@@ -1,0 +1,4 @@
+SUBSYSTEM=="usb", ATTRS{idVendor}=="28de", MODE="0666"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="28de", MODE="0666"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="28de", MODE="0666"
+
